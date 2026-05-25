@@ -1,0 +1,7 @@
+{
+  "smiles_column": "smiles",
+  "name_column": "name",
+  "atc_code": "all",
+  "top_n": 20,
+  "filter_preset": "safe"
+}

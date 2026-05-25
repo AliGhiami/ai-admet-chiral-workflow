@@ -1,0 +1,12 @@
+name = "ai-admet-chiral-workflow"
+description = "ADMET property prediction pipeline with DrugBank percentile scoring for drug candidate ranking. Accepts a CSV of molecule names and/or SMILES strings and produces a ranked list of candidates with a color-coded HTML report."
+
+[dependencies]
+# Node 02 requires validated molecules from Node 01
+02_compute = ["01_resolve_validate"]
+
+# Node 03 requires raw predictions from Node 02
+03_filter_rank = ["02_compute"]
+
+# Node 04 requires ranked candidates from Node 03
+04_visualize = ["03_filter_rank"]

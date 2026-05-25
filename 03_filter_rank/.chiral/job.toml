@@ -1,0 +1,20 @@
+name = "Filter & Rank"
+description = "Apply safety classification thresholds (from admet_utils._classify_property) as hard filters, then rank surviving candidates using an MPO composite score. Returns the top N molecules."
+inputs = ["raw_predictions.csv"]
+outputs = ["filtered_candidates.csv", "analysis_summary.json"]
+
+[container]
+image = "admet-pipeline:latest"
+
+[scripts]
+run = "run.sh"
+
+[params.top_n]
+type = "integer"
+default = "20"
+hint = "Maximum number of top-ranked candidates to return"
+
+[params.filter_preset]
+type = "string"
+default = "safe"
+hint = "Safety filter preset: 'safe' (hERG<0.5, DILI<0.5, AMES<0.5, ClinTox<0.3), 'strict' (tighter thresholds), or 'none' (no filtering)"

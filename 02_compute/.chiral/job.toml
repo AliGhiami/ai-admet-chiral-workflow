@@ -1,0 +1,20 @@
+name = "Compute ADMET"
+description = "Run ADMET-AI predictions using the ADMETModel Python API. Predicts 49 pharmacological properties per molecule and computes DrugBank percentile scores for contextual ranking."
+inputs = ["standardized_molecules.csv"]
+outputs = ["raw_predictions.csv"]
+
+[container]
+image = "admet-pipeline:latest"
+
+[scripts]
+run = "run.sh"
+
+[params.smiles_column]
+type = "string"
+default = "smiles"
+hint = "Name of the SMILES column in standardized_molecules.csv"
+
+[params.atc_code]
+type = "string"
+default = "all"
+hint = "ATC therapeutic category to use as DrugBank reference set (e.g. 'cardiovascular agents', 'antineoplastic agents', or 'all' for the full DrugBank set)"

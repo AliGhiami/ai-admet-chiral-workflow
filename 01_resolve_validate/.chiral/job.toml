@@ -1,0 +1,20 @@
+name = "Resolve & Validate"
+description = "Resolve drug names to SMILES via PubChem, then validate and canonicalize all SMILES strings using RDKit. Outputs a clean, deduplicated molecule set."
+inputs = ["molecules.csv"]
+outputs = ["standardized_molecules.csv", "validation_report.json"]
+
+[container]
+image = "admet-pipeline:latest"
+
+[scripts]
+run = "run.sh"
+
+[params.smiles_column]
+type = "string"
+default = "smiles"
+hint = "Name of the column containing SMILES strings (leave blank if input is names only)"
+
+[params.name_column]
+type = "string"
+default = "name"
+hint = "Name of the column containing molecule names — used for PubChem lookup when SMILES is missing"

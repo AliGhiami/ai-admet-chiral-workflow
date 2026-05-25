@@ -1,0 +1,10 @@
+name = "Visualize Results"
+description = "Generate a self-contained HTML report with color-coded ADMET properties organized by category (Physicochemical, Absorption, Distribution, Metabolism, Excretion, Toxicity) for each ranked candidate. No server required to view."
+inputs = ["filtered_candidates.csv", "analysis_summary.json"]
+outputs = ["report.html"]
+
+[container]
+image = "admet-pipeline:latest"
+
+[scripts]
+run = "run.sh"
