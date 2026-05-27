@@ -4,7 +4,7 @@ inputs = ["raw_predictions.csv"]
 outputs = ["filtered_candidates.csv", "analysis_summary.json"]
 
 [container]
-image = "admet-pipeline:latest"
+image = "admet-pipeline:2026_05_27"
 
 [scripts]
 run = "run.sh"

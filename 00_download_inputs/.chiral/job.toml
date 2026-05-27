@@ -3,7 +3,7 @@ description = "Downloads the sample molecules CSV from the workflow repository. 
 outputs = ["molecules.csv"]
 
 [container]
-image = "admet-pipeline:latest"
+image = "admet-pipeline:2026_05_27"
 
 [scripts]
 run = "run.sh"

@@ -4,7 +4,7 @@ inputs = ["standardized_molecules.csv"]
 outputs = ["raw_predictions.csv"]
 
 [container]
-image = "admet-pipeline:latest"
+image = "admet-pipeline:2026_05_27"
 
 [scripts]
 run = "run.sh"
