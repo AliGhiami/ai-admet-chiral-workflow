@@ -9,7 +9,7 @@ A modular drug discovery pipeline for predicting ADMET (Absorption, Distribution
 
 ## Attribution
 
-This workflow uses [ADMET-AI](https://github.com/swansonk14/admet_ai), a machine learning ADMET prediction platform developed by Kyle Swanson and co-workers ([paper](https://academic.oup.com/bioinformatics/article/40/7/btae416/7698030), [blog post](https://portal.valencelabs.com/blogs/post/admet-ai-a-machine-learning-admet-platform-for-evaluation-of-large-scale-QPEa0j5OTYYHTaA)). All ADMET predictions in this workflow are generated using their models and reference datasets.
+This workflow uses [ADMET-AI](https://github.com/swansonk14/admet_ai), a machine learning ADMET prediction platform developed by Kyle Swanson and co-workers ([paper](https://academic.oup.com/bioinformatics/article/40/7/btae416/7698030), [blog post](https://admet.ai.greenstonebio.com/)). All ADMET predictions in this workflow are generated using their models and reference datasets.
 
 ---
 
