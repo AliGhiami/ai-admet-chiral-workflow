@@ -6,7 +6,7 @@ ENV USER=silva \
     PYTHONPATH=/opt/admet
 
 # Install all Python dependencies
-RUN pip install --no-cache-dir admet-ai rdkit scipy requests pandas
+RUN pip install --no-cache-dir git+https://github.com/swansonk14/admet_ai.git@9c8430862b2afd997ff1d314b30bda4418fa9b33 rdkit scipy requests pandas
 
 # Copy shared scientific core into the image at a stable, importable location
 RUN mkdir -p /opt/admet
