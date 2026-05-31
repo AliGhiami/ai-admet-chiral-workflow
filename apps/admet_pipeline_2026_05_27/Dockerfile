@@ -1,5 +1,8 @@
 FROM continuumio/miniconda3
 
+# admet-ai requires Python <3.13; pin to 3.12
+RUN conda install -y python=3.12 && conda clean -afy
+
 ENV USER=silva \
     HOME=/tmp \
     MPLCONFIGDIR=/tmp/matplotlib \
