@@ -15,10 +15,10 @@ default = "smiles"
 hint = "Name of the SMILES column in standardized_molecules.csv"
 
 [params.atc_code]
-type = "string"
+type = "enum"
 default = "all"
 hint = "ATC therapeutic category to use as DrugBank reference set. Select 'all' to compare against the full DrugBank approved set, or choose a specific therapeutic class."
-options = [
+enum_values = [
   "all",
   "2-amino-1-phenylethanol derivatives",
   "3-oxoandrosten (4) derivatives",
